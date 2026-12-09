@@ -5422,5 +5422,21 @@
         ]
       }
     }
+  },
+  "1.27.0.22": {
+    "Version": "1.27.0.22",
+    "Archs": {
+      "x64": {
+        "FileName": "Microsoft.MinecraftWindowsBeta_1.27.22.0_x64__8wekyb3d8bbwe.msixvc",
+        "Hashes": {
+          "MD5": "451cb9aeda041f6cbd89a8795824db4a",
+          "SHA256": "ba39912726ebdeb0f79e7e1004ed882e0c072cb76de300981ef83a74448180ef",
+          "SHA1": "ee949d7b4dd11ea467100430440198fb351572be"
+        },
+        "UpdateIds": [
+          "1.27.22.0.1a6f118e-fe27-4571-b5c5-4a198f5e52fa"
+        ]
+      }
+    }
   }
 }
