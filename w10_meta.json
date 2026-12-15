@@ -11372,5 +11372,21 @@
         ]
       }
     }
+  },
+  "1.26.71.1": {
+    "Version": "1.26.71.1",
+    "Archs": {
+      "x64": {
+        "FileName": "Microsoft.MinecraftUWP_1.26.7101.0_x64__8wekyb3d8bbwe.msixvc",
+        "Hashes": {
+          "MD5": "ae2f1a7a1e82e6626132f080435c2787",
+          "SHA256": "442aebdaf2f0efb9610559d6023ca6253b8f2769894c41832c24b360e69fda52",
+          "SHA1": "80d4c854614acb2b9b9208ef32473ff16d558de7"
+        },
+        "UpdateIds": [
+          "1.26.7101.0.c26035a3-a4ff-4ca5-82ae-78f5c7d515d6"
+        ]
+      }
+    }
   }
 }
