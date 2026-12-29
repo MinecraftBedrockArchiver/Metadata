@@ -144,5 +144,21 @@
         ]
       }
     }
+  },
+  "2026.1222.2055": {
+    "Version": "2026.1222.2055",
+    "Archs": {
+      "neutral": {
+        "FileName": "Microsoft.MinecraftEducationPreview_2026.1222.2055.0_neutral_~_8wekyb3d8bbwe.AppxBundle",
+        "Hashes": {
+          "MD5": "bd4e16f94e17d357941b89b1963a926c",
+          "SHA256": "f47f86326c4decd08ae0a956e52515fd762b28fcf390bc90f5b2e909d119b7b2",
+          "SHA1": "faa491ea7cda1cdab9bf8932962f7d60f26ecae1"
+        },
+        "UpdateIds": [
+          "ac9a8a31-79e9-4e9b-827a-703c008d1407"
+        ]
+      }
+    }
   }
 }
